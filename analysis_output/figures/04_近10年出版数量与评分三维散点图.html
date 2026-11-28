@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>近10年出版数量与评分三维散点图</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/echarts.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/echarts-gl.min.js"></script>
+
+    
+</head>
+<body >
+    <div id="a92f15180efd4a67b5cc87e96aba240d" class="chart-container" style="width:1100px; height:760px; "></div>
+    <script>
+        var chart_a92f15180efd4a67b5cc87e96aba240d = echarts.init(
+            document.getElementById('a92f15180efd4a67b5cc87e96aba240d'), 'white', {renderer: 'canvas', locale: 'ZH'});
+        var option_a92f15180efd4a67b5cc87e96aba240d = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "scatter3D",
+            "name": "\u5e74\u5ea6\u51fa\u7248\u6570\u636e",
+            "data": [
+                [
+                    2014,
+                    83.62,
+                    97
+                ],
+                [
+                    2015,
+                    84.42,
+                    157
+                ],
+                [
+                    2016,
+                    84.36,
+                    198
+                ],
+                [
+                    2017,
+                    91.99,
+                    254
+                ],
+                [
+                    2018,
+                    89.61,
+                    506
+                ],
+                [
+                    2019,
+                    88.01,
+                    456
+                ],
+                [
+                    2020,
+                    85.93,
+                    514
+                ],
+                [
+                    2021,
+                    82.82,
+                    684
+                ],
+                [
+                    2022,
+                    73.11,
+                    942
+                ],
+                [
+                    2023,
+                    43.04,
+                    328
+                ]
+            ],
+            "label": {
+                "show": false,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "grid3DIndex": 0,
+            "itemStyle": {
+                "opacity": 0.85
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u5e74\u5ea6\u51fa\u7248\u6570\u636e"
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis3D": {
+        "name": "\u51fa\u7248\u5e74\u4efd",
+        "show": true,
+        "scale": false,
+        "grid3DIndex": 0,
+        "nameGap": 20,
+        "logBase": 10,
+        "type": "value",
+        "min": 2014,
+        "max": 2023,
+        "splitLine": {
+            "show": true,
+            "lineStyle": {
+                "show": false
+            }
+        }
+    },
+    "yAxis3D": {
+        "name": "\u5e73\u5747\u8bc4\u5206\uff08\u5206\uff09",
+        "show": true,
+        "scale": false,
+        "grid3DIndex": 0,
+        "nameGap": 20,
+        "logBase": 10,
+        "type": "value",
+        "min": 0,
+        "max": 100,
+        "splitLine": {
+            "show": true,
+            "lineStyle": {
+                "show": false
+            }
+        }
+    },
+    "zAxis3D": {
+        "name": "\u4e66\u7c4d\u6570\u91cf\uff08\u6761\uff09",
+        "show": true,
+        "scale": false,
+        "grid3DIndex": 0,
+        "nameGap": 20,
+        "logBase": 10,
+        "type": "value",
+        "min": 0,
+        "splitLine": {
+            "show": true,
+            "lineStyle": {
+                "show": false
+            }
+        }
+    },
+    "grid3D": {
+        "boxWidth": 100,
+        "boxHeight": 100,
+        "boxDepth": 100,
+        "splitLine": {
+            "show": true,
+            "lineStyle": {
+                "show": false
+            }
+        },
+        "environment": "auto",
+        "viewControl": {
+            "autoRotate": false,
+            "autoRotateSpeed": 10,
+            "rotateSensitivity": 1,
+            "alpha": 20,
+            "beta": 40,
+            "minAlpha": -90,
+            "maxAlpha": 90
+        },
+        "zlevel": -10,
+        "left": "auto",
+        "top": "auto",
+        "right": "auto",
+        "bottom": "auto"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "\u8fd110\u5e74\u51fa\u7248\u6570\u91cf\u4e0e\u8bc4\u5206\u4e09\u7ef4\u6563\u70b9\u56fe",
+            "target": "blank",
+            "subtext": "\u51fa\u7248\u5e74\u4efd 2014\u20142023\uff1b\u8bc4\u5206\u5747\u503c\u542b0\u5206\uff0c\u5e74\u5ea6\u8bc4\u5206\u5747\u503c\u542b0\u5206\u8bb0\u5f55\uff0c\u89e3\u8bfb\u65f6\u9700\u7559\u610f\u8bc4\u5206\u6570\u636e\u53e3\u5f84",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ],
+    "visualMap": {
+        "show": true,
+        "type": "continuous",
+        "min": 97,
+        "max": 942,
+        "inRange": {
+            "color": [
+                "#50a3ba",
+                "#eac763",
+                "#d94e5d"
+            ]
+        },
+        "calculable": true,
+        "inverse": false,
+        "splitNumber": 5,
+        "dimension": 2,
+        "hoverLink": true,
+        "orient": "vertical",
+        "padding": 5,
+        "showLabel": true,
+        "itemWidth": 20,
+        "itemHeight": 140,
+        "borderWidth": 0
+    }
+};
+        chart_a92f15180efd4a67b5cc87e96aba240d.setOption(option_a92f15180efd4a67b5cc87e96aba240d);
+    </script>
+</body>
+</html>
